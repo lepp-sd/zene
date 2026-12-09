@@ -1,1 +1,40 @@
-<p>lista works!</p>
+<!--
+  File: lista.html
+  Author: Lengyel Péter
+  Group: IIE
+  Date: 2026-12-09
+-->
+
+<section>
+  <h1>Zenei albumok</h1>
+  <div class="table-wrapper">
+    <table class="table table-striped table-bordered align-middle">
+      <thead class="table-light">
+        <tr>
+          <th>Előadó</th>
+          <th>Album címe</th>
+          <th>Kiadás éve</th>
+          <th>Műfaj</th>
+          <th>Hossz (perc)</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (album of albumok; track album.cim) {
+          <tr>
+            <td>{{ album.eloado }}</td>
+            <td>
+              {{ album.cim }}
+              @if (album.hossz > 50) {
+                <span class="double-album badge rounded-pill text-bg-primary">Dupla album</span>
+              }
+            </td>
+            <td>{{ album.ev }}</td>
+            <td>{{ album.mufaj }}</td>
+            <td>{{ album.hossz }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+  <p class="total text-end">Összesen: <strong>{{ totalMinutes }} perc</strong> zene</p>
+</section>

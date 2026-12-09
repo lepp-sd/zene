@@ -1,1 +1,17 @@
-/* You can add global styles to this file, and also import other style files */
+/*
+ * File: styles.css
+ * Author: Lengyel Péter
+ * Group: IIE
+ * Date: 2026-12-09
+ */
+
+body {
+  margin: 0;
+  color: #212529;
+  font-family: var(--bs-font-sans-serif);
+  line-height: 1.5;
+}
+
+h1 {
+  margin-top: 0;
+}

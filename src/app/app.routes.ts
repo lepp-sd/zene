@@ -1,3 +1,10 @@
+/*
+ * File: app.routes.ts
+ * Author: Lengyel Péter
+ * Group: IIE
+ * Date: 2026-12-09
+ */
+
 import { Routes } from '@angular/router';
 import { Home } from './home/home';
 import { Lista } from './lista/lista';

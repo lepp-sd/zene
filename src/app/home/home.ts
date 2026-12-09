@@ -1,11 +1,8 @@
 /*
-* File: lista.component.ts
+* File: home.ts
 * Author: Lengyel Péter
-* Copyright: 2026, Lengyel Péter
-* Group: Szoft II/E 
-* Date: 2026-12-08
-* Github: https://github.com/lepp-sd/
-* Licenc: MIT
+* Group: IIE
+* Date: 2026-12-09
 */
 
 import { Component } from '@angular/core';

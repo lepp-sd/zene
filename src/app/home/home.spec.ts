@@ -1,12 +1,9 @@
 /*
-* File: lista.component.ts
-* Author: Lengyel Péter
-* Copyright: 2026, Lengyel Péter
-* Group: Szoft II/E 
-* Date: 2026-12-08
-* Github: https://github.com/lepp-sd/
-* Licenc: MIT
-*/
+ * File: home.spec.ts
+ * Author: Lengyel Péter
+ * Group: IIE
+ * Date: 2026-12-09
+ */
 
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { Home } from './home';

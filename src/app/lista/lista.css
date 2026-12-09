@@ -1,0 +1,10 @@
+/*
+ * File: lista.css
+ * Author: Lengyel Péter
+ * Group: IIE
+ * Date: 2026-12-09
+ */
+
+.table-wrapper {
+  overflow-x: auto;
+}
